@@ -65,6 +65,5 @@ You're welcome to **enhance the interface** and update the visuals based on your
 ## 📫 Contact
 
 If you have any questions or would like a more customized app for specific use cases, please feel free to contact us at the contact information below.
-- E-Mail: xtoshi9999@gmail.com
-- Telegram: [@bettyjk_0915](https://t.me/xtoshi999)
+- Telegram: [@xtoshi999](https://t.me/xtoshi999)
 
